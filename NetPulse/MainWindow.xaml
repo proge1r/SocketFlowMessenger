@@ -1,0 +1,31 @@
+﻿<Window x:Class="SocketFlow.Client.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SocketFlow Messenger" Height="450" Width="700" Background="#2D2D30">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="200" />
+        </Grid.ColumnDefinitions>
+
+        <DockPanel Grid.Column="0" Margin="0,0,10,0">
+            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+                <TextBlock Text="Your Name:" Foreground="White" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                <TextBox x:Name="UserNameBox" Width="150" Text="User"/>
+            </StackPanel>
+
+            <DockPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+                <Button x:Name="SendBtn" Content="Send" Width="80" DockPanel.Dock="Right" Click="SendBtn_Click"/>
+                <TextBox x:Name="MessageTextBox" Margin="0,0,10,0"/>
+            </DockPanel>
+
+            <ListBox x:Name="ChatListBox" Background="#3E3E42" Foreground="White" DisplayMemberPath="FullDisplay"/>
+        </DockPanel>
+
+        <StackPanel Grid.Column="1">
+            <TextBlock Text="Online Users" Foreground="White" FontWeight="Bold" Margin="0,0,0,10"/>
+            <ListBox x:Name="UsersListBox" Height="300" Background="#3E3E42" Foreground="#85E3FF" MouseDoubleClick="UsersListBox_MouseDoubleClick"/>
+            <Button x:Name="BackToGlobalBtn" Content="Back to Global Chat" Margin="0,10,0,0" Visibility="Collapsed"/>
+        </StackPanel>
+    </Grid>
+</Window>

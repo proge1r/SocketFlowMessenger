@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NetPulse/SocketFlow.Client.csproj" />
+  <Project Path="SocketFlow.Server/SocketFlow.Server.csproj" />
+</Solution>
